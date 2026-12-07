@@ -327,6 +327,13 @@
     settings = {
       default_mode = "locked";
       default_shell = "${pkgs.fish}/bin/fish";
+      terminal = {
+        font = "Hack Nerd Font Mono";
+        font_size = 10;
+        padding_left = 5;
+        padding_right = 5;
+      };
+      theme = "ayu-dark";
     };
   };
 }
