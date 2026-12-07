@@ -271,9 +271,9 @@
   programs.neovim = {
     enable = true;
     defaultEditor = true;
-    extraConfig = ''
-      autocmd FileType gitcommit set textwidth=80
-    '';
+    # extraConfig = ''
+    #   autocmd FileType gitcommit set textwidth=80
+    # '';
     vimAlias = true;
   };
 
